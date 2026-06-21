@@ -1,0 +1,26 @@
+body { 
+    background-color: #e3b5a4; 
+    display: flex; justify-content: center; align-items: center; 
+    height: 100vh; margin: 0; font-family: 'Georgia', serif; 
+}
+
+.envelope-container { position: relative; width: 400px; height: 300px; cursor: pointer; }
+.envelope-svg { width: 100%; height: 100%; }
+
+.open-text { 
+    position: absolute; top: 110px; left: 50%; transform: translateX(-50%);
+    font-size: 16px; font-weight: bold; color: #9c3377; pointer-events: none;
+}
+
+#note { 
+    display: none; width: 300px; padding: 30px; background: #FFF4EB; 
+    border: 4px solid #734; text-align: center;
+    background-image: linear-gradient(#e3b5a4 1px, transparent 1px);
+    background-size: 100% 30px;
+}
+/* Style for your photo */
+.photo-box { 
+    width: 100%; height: 180px; object-fit: cover;
+    border: 3px solid #734; margin-bottom: 20px; 
+}
+h1 { color: #9c3377; font-size: 22px; margin-top: 10px; }

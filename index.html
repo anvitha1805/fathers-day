@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>For Dad</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="envelope-container" onclick="reveal()">
+        <svg viewBox="0 0 400 300" class="envelope-svg">
+            <rect x="50" y="70" width="300" height="180" fill="#FFF4EB" stroke="#773344" stroke-width="4"/>
+            <path d="M 50 70 L 200 170 L 350 70" fill="none" stroke="#773344" stroke-width="4"/>
+            <path d="M 200 160 C 180 140, 160 160, 200 200 C 240 160, 220 140, 200 160" fill="#FFB7C5" stroke="#773344" stroke-width="2"/>
+        </svg>
+        <div class="open-text">OPEN ME</div>
+    </div>
+
+    <div id="note">
+        <img src="pic.jpeg" alt="Dad" class="photo-box">
+        <h1>HAPPY FATHER'S DAY PAPAA!</h1>
+    </div>
+
+    <script>
+        function reveal() {
+            document.querySelector('.envelope-container').style.display = 'none';
+            document.getElementById('note').style.display = 'block';
+        }
+    </script>
+</body>
+</html>
